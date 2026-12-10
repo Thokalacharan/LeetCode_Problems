@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0287-find-the-duplicate-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -31,4 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->

@@ -40,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
+## Database
+|  |
+| ------- |
+| [0619-biggest-single-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0619-biggest-single-number) |
 <!---LeetCode Topics End-->

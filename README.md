@@ -44,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0619-biggest-single-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0619-biggest-single-number) |
+## Hash Table
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0771-jewels-and-stones) |
+## String
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->

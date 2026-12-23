@@ -17,11 +17,10 @@ class Solution {
 
         HashSet<Integer> set = new HashSet<>();
 
-        for(int num : nums){
-            if(set.contains(num)){
+        for (int num : nums) {
+            if (set.contains(num)) {
                 return num;
-            }
-            else{
+            } else {
                 set.add(num);
             }
         }

@@ -36,10 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [3894-traffic-signal-color](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0771-jewels-and-stones) |
+| [3894-traffic-signal-color](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |

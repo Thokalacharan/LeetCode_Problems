@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0189-rotate-array) |
 | [3894-traffic-signal-color](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |

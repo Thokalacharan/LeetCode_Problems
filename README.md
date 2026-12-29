@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0287-find-the-duplicate-number](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0771-jewels-and-stones](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -69,4 +71,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0141-linked-list-cycle) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Thokalacharan/LeetCode_Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
